@@ -23,6 +23,7 @@
   IoLib
   BaseMemoryLib
   MemoryAllocationLib
+  PrintLib
 
 [Protocols]
   gEfiSimpleTextInProtocolGuid
