@@ -31,11 +31,11 @@
 
   INF Binaries/instantnoodlep/QcomPkg/Drivers/ChipInfoDxe/ChipInfoDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/SmemDxe/SmemDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/ULogDxe/ULogDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/NpaDxe/NpaDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/CmdDbDxe/CmdDbDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/PwrUtilsDxe/PwrUtilsDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/RpmhDxe/RpmhDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/ULogDxe/ULogDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/NpaDxe/NpaDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/CmdDbDxe/CmdDbDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/PwrUtilsDxe/PwrUtilsDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/RpmhDxe/RpmhDxe.inf
 !if $(USE_CUSTOM_DISPLAY_DRIVER) == 1
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/CPRDxe/CPRDxe.inf
 !endif
@@ -47,9 +47,9 @@
   INF MdeModulePkg/Universal/Disk/UnicodeCollation/EnglishDxe/EnglishDxe.inf
 
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/DALSYSDxe/DALSYSDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/ClockDxe/ClockDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/ClockDxe/ClockDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/VcsDxe/VcsDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/HALIOMMUDxe/HALIOMMUDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/HALIOMMUDxe/HALIOMMUDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/HWIODxe/HWIODxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/I2CDxe/I2CDxe.inf

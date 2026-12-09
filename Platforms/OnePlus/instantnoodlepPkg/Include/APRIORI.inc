@@ -17,15 +17,15 @@ APRIORI DXE {
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/HWIODxe/HWIODxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/ChipInfoDxe/ChipInfoDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/PlatformInfoDxe/PlatformInfoDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/HALIOMMUDxe/HALIOMMUDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/ULogDxe/ULogDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/CmdDbDxe/CmdDbDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/PwrUtilsDxe/PwrUtilsDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/NpaDxe/NpaDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/RpmhDxe/RpmhDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/HALIOMMUDxe/HALIOMMUDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/ULogDxe/ULogDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/CmdDbDxe/CmdDbDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/PwrUtilsDxe/PwrUtilsDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/NpaDxe/NpaDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/RpmhDxe/RpmhDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/PdcDxe/PdcDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/VcsDxe/VcsDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/ClockDxe/ClockDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/ClockDxe/ClockDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/SPMIDxe/SPMIDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ShmBridgeDxe/ShmBridgeDxeLA.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/TzDxe/ScmDxeLA.inf
