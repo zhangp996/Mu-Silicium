@@ -104,5 +104,6 @@
   INF UniXNUPkg/Application/UniXNU/UniXNU.inf
   INF UniXNUPkg/Driver/UniXNUDxe/UniXNUDxe.inf
   INF UniXNUPkg/Driver/UniXNURamDiskDxe/UniXNURamDiskDxe.inf
+  INF UniXNUPkg/Driver/AdvancedLogDxe/AdvancedLogDxe.inf
   INF DarwinBootPkg/Driver/DarwinBoot.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/KonaKeysDxe/KonaKeysDxe.inf
