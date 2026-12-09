@@ -24,13 +24,13 @@
   INF MdeModulePkg/Universal/Console/GraphicsConsoleDxe/GraphicsConsoleDxe.inf
   INF MdeModulePkg/Universal/HiiDatabaseDxe/HiiDatabaseDxe.inf
 
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/EnvDxe/EnvDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/EnvDxe/EnvDxe.inf
 
   INF ArmPkg/Drivers/ArmGicDxe/ArmGicDxe.inf
   INF ArmPkg/Drivers/TimerDxe/TimerDxe.inf
 
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/ChipInfoDxe/ChipInfoDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/SmemDxe/SmemDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/ChipInfoDxe/ChipInfoDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/SmemDxe/SmemDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ULogDxe/ULogDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/NpaDxe/NpaDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/CmdDbDxe/CmdDbDxe.inf
@@ -52,12 +52,12 @@
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/HALIOMMUDxe/HALIOMMUDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/HWIODxe/HWIODxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/I2CDxe/I2CDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/I2CDxe/I2CDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/SPIDxe/SPIDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/SPMIDxe/SPMIDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/SPMIDxe/SPMIDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/SdccDxe/SdccDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/UFSDxe/UFSDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/TLMMDxe/TLMMDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/TLMMDxe/TLMMDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/FeatureEnablerDxe/FeatureEnablerDxe.inf
 
 !if $(USE_CUSTOM_DISPLAY_DRIVER) == 1
@@ -66,9 +66,9 @@
   INF SiliciumPkg/Drivers/SimpleFbDxe/SimpleFbDxe.inf
 !endif
 
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/PlatformInfoDxe/PlatformInfoDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/PlatformInfoDxe/PlatformInfoDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/PmicDxe/PmicDxeLa.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/PmicDxe/PmicDxeLa.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ChargerExDxe/ChargerExDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/QcomChargerDxe/QcomChargerDxeLA.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.inf
@@ -101,6 +101,7 @@
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ShmBridgeDxe/ShmBridgeDxeLA.inf
 
   # UniXNU integration: menu, boot-option driver, payload RAM disk, XNU loader, FAT stack
+  INF instantnoodlepPkg/Drivers/KeysDxe/KeysDxe.inf
   INF UniXNUPkg/Application/UniXNU/UniXNU.inf
   INF UniXNUPkg/Driver/UniXNUDxe/UniXNUDxe.inf
   INF UniXNUPkg/Driver/UniXNURamDiskDxe/UniXNURamDiskDxe.inf

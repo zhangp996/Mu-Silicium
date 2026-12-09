@@ -1,0 +1,31 @@
+## @file
+# Minimal pm8150 key driver for the IN2020, no vendor DXE dependency.
+##
+
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = KeysDxe
+  FILE_GUID                      = 5F2E9B3C-1A4D-4E6B-9C7F-2D8B0E4A1F63
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = KeysEntryPoint
+
+[Sources]
+  KeysDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiDriverEntryPoint
+  UefiBootServicesTableLib
+  DebugLib
+  IoLib
+  BaseMemoryLib
+  MemoryAllocationLib
+
+[Protocols]
+  gEfiSimpleTextInProtocolGuid
+
+[Depex]
+  TRUE

@@ -2,7 +2,7 @@ APRIORI DXE {
   INF MdeModulePkg/Core/Dxe/DxeMain.inf
   INF MdeModulePkg/Universal/PCD/Dxe/Pcd.inf
 
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/EnvDxe/EnvDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/EnvDxe/EnvDxe.inf
 
   INF MdeModulePkg/Universal/ReportStatusCodeRouter/RuntimeDxe/ReportStatusCodeRouterRuntimeDxe.inf
   INF MdeModulePkg/Universal/StatusCodeHandler/RuntimeDxe/StatusCodeHandlerRuntimeDxe.inf
@@ -12,11 +12,11 @@ APRIORI DXE {
   INF EmbeddedPkg/MetronomeDxe/MetronomeDxe.inf
   INF ArmPkg/Drivers/TimerDxe/TimerDxe.inf
 
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/SmemDxe/SmemDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/SmemDxe/SmemDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/DALSYSDxe/DALSYSDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/HWIODxe/HWIODxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/ChipInfoDxe/ChipInfoDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/PlatformInfoDxe/PlatformInfoDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/ChipInfoDxe/ChipInfoDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/PlatformInfoDxe/PlatformInfoDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/HALIOMMUDxe/HALIOMMUDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ULogDxe/ULogDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/CmdDbDxe/CmdDbDxe.inf
@@ -26,15 +26,15 @@ APRIORI DXE {
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/PdcDxe/PdcDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/VcsDxe/VcsDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ClockDxe/ClockDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/SPMIDxe/SPMIDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/SPMIDxe/SPMIDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ShmBridgeDxe/ShmBridgeDxeLA.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/TzDxe/ScmDxeLA.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/TLMMDxe/TLMMDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/TLMMDxe/TLMMDxe.inf
 
   INF MdeModulePkg/Universal/ResetSystemRuntimeDxe/ResetSystemRuntimeDxe.inf
 
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/I2CDxe/I2CDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/PmicDxe/PmicDxeLa.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/I2CDxe/I2CDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/PmicDxe/PmicDxeLa.inf
 
   INF MdeModulePkg/Universal/Disk/DiskIoDxe/DiskIoDxe.inf
   INF MdeModulePkg/Universal/Disk/PartitionDxe/PartitionDxe.inf
