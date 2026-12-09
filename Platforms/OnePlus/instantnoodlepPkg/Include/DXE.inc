@@ -67,7 +67,7 @@
 !endif
 
   INF Binaries/instantnoodlep/QcomPkg/Drivers/PlatformInfoDxe/PlatformInfoDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/PmicDxe/PmicDxeLa.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ChargerExDxe/ChargerExDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/QcomChargerDxe/QcomChargerDxeLA.inf

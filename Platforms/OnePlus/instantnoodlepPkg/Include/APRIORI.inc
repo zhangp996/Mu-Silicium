@@ -90,7 +90,7 @@ APRIORI DXE {
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/UsbMsdDxe/UsbMsdDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/UsbDeviceDxe/UsbDeviceDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/UsbConfigDxe/UsbConfigDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/LimitsDxe/LimitsDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
