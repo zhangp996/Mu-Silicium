@@ -86,7 +86,6 @@
   # ACPI Tables
   #
   instantnoodlep/AcpiTables.inf
-  instantnoodlepPkg/Drivers/KeysDxe/KeysDxe.inf
 
   #
   # UniXNU integration (docs/porting/uefi-firmware#required-integration)

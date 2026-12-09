@@ -101,8 +101,8 @@
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ShmBridgeDxe/ShmBridgeDxeLA.inf
 
   # UniXNU integration: menu, boot-option driver, payload RAM disk, XNU loader, FAT stack
-  INF instantnoodlepPkg/Drivers/KeysDxe/KeysDxe.inf
   INF UniXNUPkg/Application/UniXNU/UniXNU.inf
   INF UniXNUPkg/Driver/UniXNUDxe/UniXNUDxe.inf
   INF UniXNUPkg/Driver/UniXNURamDiskDxe/UniXNURamDiskDxe.inf
   INF DarwinBootPkg/Driver/DarwinBoot.inf
+  INF Binaries/instantnoodlep/QcomPkg/Drivers/KonaKeysDxe/KonaKeysDxe.inf
