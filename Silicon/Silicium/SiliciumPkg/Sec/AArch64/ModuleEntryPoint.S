@@ -13,6 +13,10 @@
 .set CTRL_SPAN_BIT, BIT23
 
 ASM_FUNC (_ModuleEntryPoint)
+  // Preserve the ABL's x0 (firmware FDT) before anything clobbers it.
+  ldr   x9, =ASM_PFX (mEntryArgX0)
+  str   x0, [x9]
+
   // Do Platform Specific Initialization
   bl    ASM_PFX (PlatformAssemblyInitialize)
 

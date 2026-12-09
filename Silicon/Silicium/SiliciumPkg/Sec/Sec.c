@@ -16,6 +16,12 @@
 #include <Library/TimerLib.h>
 #include <Library/HobLib.h>
 
+// The ABL passes the firmware FDT in x0; UniXNURamDiskDxe consumes this HOB.
+UINT64  mEntryArgX0;
+STATIC CONST EFI_GUID  mEntryArgHobGuid = {
+  0xDAEE82E6, 0x8090, 0x4E72, { 0xBF, 0xB9, 0x78, 0xC1, 0x3C, 0xD4, 0xE3, 0x59 }
+};
+
 #include "Sec.h"
 
 #ifndef MDEPKG_NDEBUG
@@ -117,6 +123,9 @@ SecMain (VOID)
   if (EFI_ERROR (Status)) {
     return;
   }
+
+  // Publish the ABL's FDT pointer for UniXNURamDiskDxe
+  BuildGuidDataHob (&mEntryArgHobGuid, &mEntryArgX0, sizeof (UINT64));
 
   // Build CPU HOB
   BuildCpuHob (ArmGetPhysicalAddressBits (), PcdGet8 (PcdPrePiCpuIoSize));
