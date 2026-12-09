@@ -46,12 +46,12 @@
   INF FatPkg/EnhancedFatDxe/Fat.inf
   INF MdeModulePkg/Universal/Disk/UnicodeCollation/EnglishDxe/EnglishDxe.inf
 
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/DALSYSDxe/DALSYSDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/DALSYSDxe/DALSYSDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/ClockDxe/ClockDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/VcsDxe/VcsDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/HALIOMMUDxe/HALIOMMUDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/HWIODxe/HWIODxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/HWIODxe/HWIODxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/I2CDxe/I2CDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/SPIDxe/SPIDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/SPMIDxe/SPMIDxe.inf

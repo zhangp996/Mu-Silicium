@@ -13,8 +13,8 @@ APRIORI DXE {
   INF ArmPkg/Drivers/TimerDxe/TimerDxe.inf
 
   INF Binaries/instantnoodlep/QcomPkg/Drivers/SmemDxe/SmemDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/DALSYSDxe/DALSYSDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/HWIODxe/HWIODxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/DALSYSDxe/DALSYSDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/HWIODxe/HWIODxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/ChipInfoDxe/ChipInfoDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/PlatformInfoDxe/PlatformInfoDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/HALIOMMUDxe/HALIOMMUDxe.inf
@@ -93,7 +93,7 @@ APRIORI DXE {
   INF Binaries/instantnoodlep/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/LimitsDxe/LimitsDxe.inf
-  INF Binaries/instantnoodlep/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
+#   INF Binaries/instantnoodlep/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/HashDxe/HashDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/CipherDxe/CipherDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/MacDxe/MacDxe.inf
