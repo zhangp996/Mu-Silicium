@@ -103,6 +103,10 @@ STATIC EFI_EVENT                       mWaitForKey;
 STATIC UINT16                          mApidGpio6;
 STATIC UINT16                          mApidGpio7;
 STATIC UINT16                          mApidPon;
+STATIC UINT16                          mApid2Gpio6;
+STATIC UINT16                          mApid2Gpio7;
+STATIC UINT32                          mTmpMap;
+STATIC UINT32                          mTmpOwner;
 STATIC UINT32                          mMapGpio6;
 STATIC UINT32                          mMapGpio7;
 STATIC UINT32                          mMapPon;
@@ -183,6 +187,9 @@ DiagPrint (
   DiagLine (L"pon   ppid=%03x apid=%d map=%08x owner=%x\r\n",
             PMIC_ARB_PPID (PMIC_SID, PON_RT_STS_ADDR),
             (INT32)((mApidPon == 0xFFFF) ? -1 : mApidPon), mMapPon, mOwnerPon);
+  DiagLine (L"sid2 gpio6 apid=%d gpio7 apid=%d (pm8150b; keys on sid0)\r\n",
+            (INT32)((mApid2Gpio6 == 0xFFFF) ? -1 : mApid2Gpio6),
+            (INT32)((mApid2Gpio7 == 0xFFFF) ? -1 : mApid2Gpio7));
   DiagLine (L"raw RTSTS g6=%02x g7=%02x pon=%02x  STS1 g6=%02x g7=%02x\r\n",
             mLastGpio6, mLastGpio7, mLastPon, mLastGpio6Sts1, mLastGpio7Sts1);
   DiagLine (L"parsed volup=%d voldn=%d power=%d\r\n",
@@ -220,12 +227,19 @@ SpmiFindApid (
       continue;
     }
 
+    //
+    // The observer read does not require the APID to be owned by our execution
+    // environment: the mainline ppid_to_apid table keeps the first mapping when
+    // no mapping for this EE exists, and the reference key driver also just
+    // builds a PPID->APID table.  Take the first/any PPID match and record the
+    // owner only for the diagnostic.  Requiring (owner & 7) == EE0 was wrong:
+    // when the PMIC peripherals are owned by another EE the lookup returned
+    // 0xFFFF and no key was ever read.
+    //
     Owner       = MmioRead32 (SPMI_CNFG_BASE + 4u * Index);
     *MapValue   = Map;
     *OwnerValue = Owner;
-    if ((Owner & 0x7) == SPMI_EE) {
-      return Index;
-    }
+    return Index;
   }
 
   return 0xFFFF;
@@ -413,6 +427,14 @@ KeysEntryPoint (
   mApidGpio6 = SpmiFindApid (PMIC_SID, GPIO6_RT_STS_ADDR, &mMapGpio6, &mOwnerGpio6);
   mApidGpio7 = SpmiFindApid (PMIC_SID, GPIO7_RT_STS_ADDR, &mMapGpio7, &mOwnerGpio7);
   mApidPon   = SpmiFindApid (PMIC_SID, PON_RT_STS_ADDR, &mMapPon, &mOwnerPon);
+
+  //
+  // Diagnostic only: the same PPIDs on SPMI slave 2 (pm8150b).  The key pins
+  // are under pm8150@0 in the device tree, but print this so a "sid=2" guess
+  // can be ruled in or out from the screen.
+  //
+  mApid2Gpio6 = SpmiFindApid (2, GPIO6_RT_STS_ADDR, &mTmpMap, &mTmpOwner);
+  mApid2Gpio7 = SpmiFindApid (2, GPIO7_RT_STS_ADDR, &mTmpMap, &mTmpOwner);
 
   //
   // Force the key pins to digital input with a 30 uA pull-up and enable them,
