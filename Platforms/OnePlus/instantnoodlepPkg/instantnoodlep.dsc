@@ -50,16 +50,16 @@
   # SMBIOS
   #
   gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemManufacturer|"OnePlus"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemModel|"8T"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailModel|"instantnoodlep"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailSku|"8T_instantnoodlep"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemBoardModel|"8T"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemModel|"8 Pro"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailModel|"IN2020"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailSku|"IN2020_instantnoodlep"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemBoardModel|"8 Pro"
 
   #
   # Simple Frame Buffer
   #
-  gSiliciumPkgTokenSpaceGuid.PcdFrameBufferWidth|1080
-  gSiliciumPkgTokenSpaceGuid.PcdFrameBufferHeight|2400
+  gSiliciumPkgTokenSpaceGuid.PcdFrameBufferWidth|1440
+  gSiliciumPkgTokenSpaceGuid.PcdFrameBufferHeight|3168
   gSiliciumPkgTokenSpaceGuid.PcdFrameBufferColorDepth|32
 
   #
