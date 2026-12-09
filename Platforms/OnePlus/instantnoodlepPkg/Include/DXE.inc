@@ -99,3 +99,11 @@
   INF Binaries/instantnoodlep/QcomPkg/Drivers/PILProxyDxe/PILProxyDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/SPSSDxe/SPSSDxe.inf
   INF Binaries/instantnoodlep/QcomPkg/Drivers/ShmBridgeDxe/ShmBridgeDxeLA.inf
+
+  # UniXNU integration: menu, boot-option driver, payload RAM disk, XNU loader, FAT stack
+  INF UniXNUPkg/Application/UniXNU/UniXNU.inf
+  INF UniXNUPkg/Driver/UniXNUDxe/UniXNUDxe.inf
+  INF UniXNUPkg/Driver/UniXNURamDiskDxe/UniXNURamDiskDxe.inf
+  INF DarwinBootPkg/Driver/DarwinBoot.inf
+  INF MdeModulePkg/Universal/Disk/DiskIoDxe/DiskIoDxe.inf
+  INF FatPkg/EnhancedFatDxe/Fat.inf
