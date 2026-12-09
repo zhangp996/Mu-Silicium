@@ -36,7 +36,8 @@
 
   Mapping to the UEFI input model (UEFI spec, EFI_INPUT_KEY): volume up ->
   KEY_SCAN_UP (0x01), volume down -> KEY_SCAN_DOWN (0x02), power -> Enter
-  (UnicodeChar 0x0D).
+  (UnicodeChar 0x0D).  Each key is read independently, so the power key still
+  works if the volume GPIO reads are not usable.
 
   Copyright (c) 2026, IN2020 firmware bring-up.
   SPDX-License-Identifier: BSD-2-Clause-Patent
@@ -83,8 +84,8 @@
 #define GPIO7_STATUS_ADDR   0xC608   // 0xc600 + QPNP_REG_STATUS1 0x08
 #define GPIO_STATUS_IN_BIT  BIT0     // active-low: 0 while pressed
 
-#define KEY_SCAN_UP             0x01
-#define KEY_SCAN_DOWN           0x02
+#define KEY_SCAN_UP         0x01
+#define KEY_SCAN_DOWN       0x02
 #define UNICODE_ENTER       0x000D
 
 STATIC EFI_SIMPLE_TEXT_INPUT_PROTOCOL  mSimpleTextIn;
@@ -217,33 +218,33 @@ PollKeys (
     return;
   }
 
-  if (EFI_ERROR (SpmiReadByte (mApidGpio6, GPIO6_STATUS_ADDR, &Gpio6))) {
-    return;
-  }
-  if (EFI_ERROR (SpmiReadByte (mApidGpio7, GPIO7_STATUS_ADDR, &Gpio7))) {
-    return;
-  }
-  if (EFI_ERROR (SpmiReadByte (mApidPon, PON_RT_STS_ADDR, &Pon))) {
-    return;
-  }
-
-  VolUp   = ((Gpio6 & GPIO_STATUS_IN_BIT) == 0);
-  VolDown = ((Gpio7 & GPIO_STATUS_IN_BIT) == 0);
-  Power   = ((Pon & PON_KPDPWR_BIT) == 0);
-
-  if (VolUp && !mPrevVolUp) {
-    QueueKey (KEY_SCAN_UP, 0);
-  }
-  if (VolDown && !mPrevVolDown) {
-    QueueKey (KEY_SCAN_DOWN, 0);
-  }
-  if (Power && !mPrevPower) {
-    QueueKey (0, UNICODE_ENTER);
+  //
+  // Read each key independently: a failed GPIO read must not disable the
+  // power key (the minimum the menu needs to select an entry).
+  //
+  if (!EFI_ERROR (SpmiReadByte (mApidGpio6, GPIO6_STATUS_ADDR, &Gpio6))) {
+    VolUp = ((Gpio6 & GPIO_STATUS_IN_BIT) == 0);
+    if (VolUp && !mPrevVolUp) {
+      QueueKey (KEY_SCAN_UP, 0);
+    }
+    mPrevVolUp = VolUp;
   }
 
-  mPrevVolUp   = VolUp;
-  mPrevVolDown = VolDown;
-  mPrevPower   = Power;
+  if (!EFI_ERROR (SpmiReadByte (mApidGpio7, GPIO7_STATUS_ADDR, &Gpio7))) {
+    VolDown = ((Gpio7 & GPIO_STATUS_IN_BIT) == 0);
+    if (VolDown && !mPrevVolDown) {
+      QueueKey (KEY_SCAN_DOWN, 0);
+    }
+    mPrevVolDown = VolDown;
+  }
+
+  if (!EFI_ERROR (SpmiReadByte (mApidPon, PON_RT_STS_ADDR, &Pon))) {
+    Power = ((Pon & PON_KPDPWR_BIT) == 0);
+    if (Power && !mPrevPower) {
+      QueueKey (0, UNICODE_ENTER);
+    }
+    mPrevPower = Power;
+  }
 }
 
 STATIC
