@@ -7,21 +7,24 @@ requires_kernel_header = true
 #
 # UEFI FD Configs
 #
-# XBL's UEFI window on kona: kboot_uboot_logmem@0x9FE00000 sits directly after it,
-# which both bounds the window end and matches the vendor package layout.
+# XBL's UEFI window on kona: the device's BootShim header and the working
+# reference image both place the firmware volume at 0x9E400000, 4 MiB.
 [uefi_fd]
-base = 0x9FC00000
-size = 0x300000
+base = 0x9E400000
+size = 0x400000
 
 #
 # Android Boot Image Kernel Configs
 #
+# The hardware-validated transport keeps the BootShim + firmware blob raw (no
+# gzip) because that is what the reference image and our working images use.
 [boot_image_kernel]
-kernel_compression = "gzip"
+kernel_compression = "none"
 append_dtb         = true
 
 #
 # Android Boot Image Configs
 #
+# Header v2: the device tree can live in its own field.
 [boot_image]
-header_version = 1
+header_version = 2
