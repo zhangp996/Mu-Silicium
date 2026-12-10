@@ -71,6 +71,13 @@
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/PmicDxe/PmicDxeLa.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/ChargerExDxe/ChargerExDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/QcomChargerDxe/QcomChargerDxeLA.inf
+# USB device mode is deliberately left to the ABL fastboot gadget: the UniXNU
+# QcomXnuUsbDebug driver (kernel side, qcom-usb-debug=1) qualifies the inherited
+# DWC3 DEVICE state and reports a refusal on the panic screen instead of bringing
+# its own controller up. Enabling the vendor set below is a separate change with
+# its own 900E risk: UsbfnDwc3Dxe/UsbConfigDxe/UsbDeviceDxe need ClockDxe, NpaDxe,
+# CmdDbDxe, RpmhDxe, SmemDxe, PmicDxe and DALSYSDxe, which are also disabled here.
+# Read docs/usb-debug.md in the device repository before uncommenting.
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/AdcDxe/AdcDxe.inf
 #   INF Binaries/instantnoodlep/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
